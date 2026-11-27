@@ -8,7 +8,7 @@ if (!window.ASobs) { window.ASlim = 0; window.ASobs = new MutationObserver(ms =>
 SQ.ta = () => [...document.querySelectorAll('textarea')].find(e => e.offsetParent);
 SQ.setP = t => { const ta = SQ.ta(); const set = Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set; set.call(ta, ''); ta.dispatchEvent(new Event('input', { bubbles: true })); set.call(ta, t); ta.dispatchEvent(new Event('input', { bubbles: true })); return ta.value.length; };
 SQ.ok = () => document.body.innerText.includes('Unlimited · On') && /(^|\n)\s*0 credits/.test(document.body.innerText);
-SQ.done = (pre = 'HAARSCHARF-') => [...document.querySelectorAll('img')].filter(i => (i.alt || '').startsWith(pre)).map(i => [i.alt.split(' ')[0].replace(/[.:]$/, ''), i.src]);
+SQ.done = (pre = 'HS4-') => [...document.querySelectorAll('img')].filter(i => (i.alt || '').startsWith(pre)).map(i => [i.alt.split(' ')[0].replace(/[.:]$/, ''), i.src]);
 SQ.mine = () => SQ.log.filter(l => l.st === 'sent' && !SQ.done().some(d => d[0] === l.id)).length;
 SQ.submit = async (id, p) => {
   if (!SQ.ok()) return 'NOT-UNLIMITED';

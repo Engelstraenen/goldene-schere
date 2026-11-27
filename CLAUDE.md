@@ -33,6 +33,9 @@ Gratis zuerst (sjinn Unlimited). Bezahlte Endrender nur nach OK. Demo → GitHub
 - 24.11.2026: Eugen: Impressum = Impressum der verlinkten Seite goldeneschere-herrenfriseur-ratingen.de (Markus Stein, Poststr. 2, USt-ID DE815626621) + Filiale Lintorf ergänzt. Kundenzitate, E-Mail, Facebook von seiner Seite bleiben. Nicht nach Inhaberdaten fragen, sondern auf der verlinkten Seite nachsehen.
 - 24.11.2026: Eugen: altes Startbild GS-HA war Mitte (Poststraße) → neues Startbild LH-3 „Feierabend“ (Lintorf innen, Backsteinwand + goldener Schriftzug, Barber am Stuhl, fast s/w + Gold), Dreamina Sunburst 2K (2560×1440), Datei heroL3. LH-2 (Clipper-Fade innen) als Reserve heroL2. Keine KI-Personen in Außenszenen (wirken reinkopiert).
 
+- 27.11.2026: NEUBAU V4 (Banger-Seiten, Ablauf V2.71). 4 Storyboards (konzepte/v4, vorschau/v4). Eugen wählt ZWEI Seiten: Storyboard 2 „Eine Umdrehung“ = Friseur für alle Frisuren (HAARSCHARF, Studio-Grau #d8d5ce + Lackrot #c8102e, Archivo + Inter) und Storyboard 4 „Reinlaufen“ (nach seinem Reel KONKRETE) = Barbershop, Männer schneiden Männer (Arbeitsname KANTE, Beton #cbc7c0 + Schwarz + Acid-Lime #d4ff3a, Anton + Space Grotesk). Goldene Schere (Repo goldene-schere) bleibt unverändert.
+- 27.11.2026: Code je Seite in sites/haarscharf und sites/barber (eigene Git-Repos, im Haupt-Repo ignoriert). Bilder: konzepte/v4/bild_jobs.py → sjinn GPT Image 2 (Skript tools/sjinn_v4.js + sjinn_set.js, Format/Auflösung je Auftrag), holen tools/hol.py, Web-Fassung + Nachschärfen tools/web4.py, Personen-Masken (Riesenschrift hinter dem Kopf) tools/masken.py (rembg, ~/.venvs/rembg). Filme: konzepte/v4/film-prompts.md (Dreamina, Platz über Koordination).
+
 ## 12. Filiale Lintorf – Fakten (Stand 24.11.2026, Google Maps)
 - Goldene Schere Ratingen-Lintorf, Lintorfer Markt 4, 40885 Ratingen, Tel. 01575 9455704, keine eigene Website.
 - Mo–Fr 9–18, Sa 9–15, So zu. Google 4,7 (301), Themen: Termin, Bart, Jungs, Team. Link maps.google.com/?cid=263689196648639723.
@@ -45,6 +48,9 @@ Gratis zuerst (sjinn Unlimited). Bezahlte Endrender nur nach OK. Demo → GitHub
 - sjinn-Referenzen (Upload 23.11.): fassade f9315ab2…, innen 68c30892…, rasur 8274df15…, werkzeug 6ab55925…, bart c12d1be0…
 
 ## 7. Befehle
+- V4 Vorschau: `python3 tools/serve.py 4440 sites/haarscharf` → http://localhost:4440 (HAARSCHARF) · `python3 tools/serve.py 4441 sites/barber` → http://localhost:4441 (Barbershop)
+- V4 bauen: `cd sites/haarscharf && python3 build.py` bzw. `sites/barber`
+- V4 prüfen: `python3 tools/shot4.py URL AUSGABE 1440x900,390x844 ".spin:0,#looks:0"`
 - Vorschau: `python3 tools/serve.py 4390` → http://localhost:4390
 - Prüfen: `python3 tools/shots.py http://localhost:4390/ /tmp/claude-501/gs 1440x900,390x844`
 

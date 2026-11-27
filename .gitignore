@@ -6,3 +6,4 @@ assets-roh/
 konzepte/*.jpg
 !konzepte/*_vorschau.jpg
 .DS_Store
+sites/
