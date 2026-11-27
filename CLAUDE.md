@@ -39,6 +39,9 @@ Gratis zuerst (sjinn Unlimited). Bezahlte Endrender nur nach OK. Demo → GitHub
 - 27.11.2026: Barbershop ohne Reel neu als KANTE „Wisch drüber“ (SB1 auf Männer umgebaut, Aubergine #24121f + Mint #9fe3c6, Syne + Inter), Film V5b EIN Zug 15 s im Spiegel.
 - 27.11.2026: Eugen lehnt Barbershop-Film ab (zwei Clips sichtbar, Halle wie 100 m). Neu: EIN Clip 15 s, nur Startbild (kompakter Laden), Tempo wie Reel KONKRETE (Tür 1 s, drin 1,5 s, Stuhl 3 s), Rest Handlung am Stuhl. Barber-Seite enger an die Reel-Vorlage (inkl. Preisliste). Zwei Repos: haarscharf-site (Friseur), barbershop-site (Barbershop).
 
+- 27.11.2026: HAARSCHARF (Friseur, haarscharf-site) von Eugen ABGENOMMEN (Look-Finder Männer/Frauen, Team ohne Ellipse, Film geschärft v27j).
+- 27.11.2026: Barbershop KANTE NICHT abgenommen, PAUSIERT (Eugen: Platz für ASTREIN + Dachdecker, kein neues Projekt). Feedback: „sieht nicht nach Barbershop-Design aus“, Personal nicht wie typische Barber gekleidet (Look/Outfits der Szene treffen), Idee „Wisch drüber“ an sich cool, Umsetzung noch „sehr low“. Beim Wiederaufnehmen: echte Barbershop-Bildsprache recherchieren, dann neue Storyboards. Keine Medienjobs bis dahin.
+
 ## 12. Filiale Lintorf – Fakten (Stand 24.11.2026, Google Maps)
 - Goldene Schere Ratingen-Lintorf, Lintorfer Markt 4, 40885 Ratingen, Tel. 01575 9455704, keine eigene Website.
 - Mo–Fr 9–18, Sa 9–15, So zu. Google 4,7 (301), Themen: Termin, Bart, Jungs, Team. Link maps.google.com/?cid=263689196648639723.
