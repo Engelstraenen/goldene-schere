@@ -1,0 +1,24 @@
+{
+ "haarscharf": [
+  "Wie Storyboard: Kopf frontal, rote Gradscheibe, Riesenschrift HAARSCHARF läuft hinter dem Kopf (Personen-Maske). Kopf im Foto etwas größer als im Storyboard.",
+  "90°: echter Film dreht per Scroll, die Maße 9 / 3 / 0,5 mm zeichnen sich als rote Linien an den Fade. Text steht rechts statt der Callouts allein.",
+  "180°: Nacken von hinten, Linie „Nacken freihand“. Wie Storyboard.",
+  "270°: Profil mit Bart, Linie „Bart & Kontur“. Wie Storyboard.",
+  "Look-Finder: 6 echte Porträts (Buzz, Crop, Mullet, Curly Taper, Long Layers, Bob). Zusätzlich 3 Fragen über dem Raster, die passende Looks rot markieren.",
+  "Farbe: dieselbe Frau in 5 echten Farbfotos (Aschblond, Honig, Kupfer, Espresso, Rosé), Wechsel per Chip mit Kreis-Reveal. Seite dunkel statt grau, damit die Farben leuchten.",
+  "Termin: Stuhl + Buchungskarte mit Leistung, 4 Stylisten (aus dem Teamfoto), Tag, Uhrzeiten, Warteliste, Wunschfoto. Stuhl steht im Hochformat statt frei.",
+  "Team auf rundem Podest, rote Ellipse zeichnet sich beim Scrollen. Die Wörter Ausbildung/Meisterkurs/4-Tage-Woche stehen im eigenen Karriere-Kapitel direkt danach.",
+  "Handy: Kopf unten im Bild, Gradscheibe drumherum, Text als Karte unten. Knöpfe „Termin wählen“ und „Look finden“."
+ ],
+ "barber": [
+  "Nachtstraße mit Glastür und Lime-Linie. Ohne Schriftzug über der Tür (Name noch offen, Schrift in KI-Bildern wird oft falsch). Tür frontal statt schräg.",
+  "Echter Film: Kamera fährt per Scroll auf die Tür zu und hinein. Ecken-Wörter wechseln mit.",
+  "Halle mit Lichtraster, Barber hinten am letzten Stuhl. Wie Storyboard.",
+  "Über der Schulter am Skin Fade. Der Film schnitt hier hart, deshalb Zoom auf den Barber hinten, der per Code ins Stuhl-Foto übergeht.",
+  "Helles Editorial „Null Kompromiss.“ mit s/w Clipper-Foto, die Fläche wischt von unten hoch.",
+  "Schwarzes Riesen-Menü TERMIN / LOOKS / TEAM / AKADEMIE / BESUCH, Akademie in Lime. Hover wechselt das Foto rechts.",
+  "„Was wir können.“ mit 4 Profilen. Nur Männer (Barbershop = Männer schneiden Männer), darum Buzz + Bart statt Bob. Dazu Fade-Höhe-Wähler und Leistungen mit Dauer.",
+  "„Dein Stuhl.“ mit Buchungskarte, 4 Barbern aus dem Teamfoto, „Wie immer?“-Knopf und Live-Stuhlplan (Beispiel).",
+  "Handy: Film läuft hochkant, Text unten, Lime-Knopf „Stuhl buchen“."
+ ]
+}
