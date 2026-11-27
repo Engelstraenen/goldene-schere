@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 site = sys.argv[1]
 CFG = {
  'haarscharf': ('konzepte/v4/roh/SB2.png', 'http://localhost:4440/', ['.spin:0', '.spin:.26', '.spin:.5', '.spin:.74', '#looks:0', '#farbe:0', '#termin:.1', '#team:0', '.spin:0']),
- 'barber': ('konzepte/v4/roh/SB4.png', 'http://localhost:4441/', ['.walk:0', '.walk:.3', '.walk:.55', '.walk:.9', '#edit:0', '#menu:0', '#looks:0', '#buchen:0', '.walk:0']),
+ 'barber': ('konzepte/v4/roh/SB1.png', 'http://localhost:4441/', ['.hero:0', '#wand:0', '#hoehe:0', '.filmsec:.1', '.filmsec:.9', '#bart:0', '#termin:0', '#karriere:0', '.hero:0']),
 }[site]
 out = os.path.join('abnahme', site); os.makedirs(out, exist_ok=True)
 sb = Image.open(CFG[0]).convert('RGB'); W, H = sb.size

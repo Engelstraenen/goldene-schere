@@ -4,7 +4,7 @@ Notizen je Panel in abnahme/notes.json: {"haarscharf": ["...", ...9], "barber": 
 import json, os
 NOTES = json.load(open('abnahme/notes.json'))
 SITES = [('haarscharf', 'HAARSCHARF · Friseur', 'Storyboard 2 „Eine Umdrehung“', 'https://engelstraenen.github.io/haarscharf-site/', 'https://github.com/Engelstraenen/haarscharf-site'),
-         ('barber', 'KANTE · Barbershop', 'Storyboard 4 „Reinlaufen“ (nach Reel)', 'https://engelstraenen.github.io/barbershop-site/', 'https://github.com/Engelstraenen/barbershop-site')]
+         ('barber', 'KANTE · Barbershop', 'Storyboard 1 „Wisch drüber“ (auf Barber umgebaut)', 'https://engelstraenen.github.io/barbershop-site/', 'https://github.com/Engelstraenen/barbershop-site')]
 STATUS = json.load(open('abnahme/status.json'))
 h = ['''<title>Haarscharf Abnahme</title>
 <meta name="claude:viewport-fit-sides" content="cover">

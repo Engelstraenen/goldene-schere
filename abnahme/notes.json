@@ -11,14 +11,14 @@
   "Handy: Text oben in der freien Fläche, Kopf mit Gradscheibe darunter, Grad-Knöpfe unten. Querformat: Bild füllt die Fläche, Text rechts."
  ],
  "barber": [
-  "Nachtstraße mit Glastür und Lime-Linie. Ohne Schriftzug über der Tür (Name noch offen, Schrift in KI-Bildern wird oft falsch). Tür frontal statt schräg.",
-  "Echter Film: Kamera fährt per Scroll auf die Tür zu und hinein. Ecken-Wörter wechseln mit.",
-  "Halle mit Lichtraster, Barber hinten am letzten Stuhl. Wie Storyboard.",
-  "Über der Schulter am Skin Fade. Der Film schnitt hier hart, deshalb Zoom auf den Barber hinten, der per Code ins Stuhl-Foto übergeht.",
-  "Helles Editorial „Null Kompromiss.“ mit s/w Clipper-Foto, die Fläche wischt von unten hoch.",
-  "Schwarzes Riesen-Menü TERMIN / LOOKS / TEAM / AKADEMIE / BESUCH, Akademie in Lime. Hover wechselt das Foto rechts.",
-  "„Was wir können.“ mit 4 Profilen. Nur Männer (Barbershop = Männer schneiden Männer), darum Buzz + Bart statt Bob. Dazu Fade-Höhe-Wähler und Leistungen mit Dauer.",
-  "„Dein Stuhl.“ mit Buchungskarte, 4 Barbern aus dem Teamfoto, „Wie immer?“-Knopf und Live-Stuhlplan (Beispiel).",
-  "Handy: Film läuft hochkant, Text unten, Lime-Knopf „Stuhl buchen“."
+  "Wie Storyboard: Vorher/Nachher im Spiegel mit Mint-Rahmen, Linie zieht beim Laden einmal selbst, dann per Finger/Maus. Anderes Modell (dunkle Locken). Handy: Spiegel oben, Text darunter.",
+  "Spiegelwand mit vier Barbern. Abweichung: nur Männer (Barbershop) statt 2 Frauen; Badge „frei 15:30“ sitzt in der Barber-Karte unter den Spiegeln, Tipp wählt ihn im Termin vor.",
+  "Fade-Höhe: derselbe Kopf in 4 echten Fotos (Low, Mid, High, Buzz + Bart) per Knopf. Abweichung: keine Barber-Hand am Kopf und keine high/mid/low-Linien im Bild.",
+  "Neu statt Chips-Panel: echter Film im Spiegel, EIN Zug 15 s (Locken → Mid Fade, keine Schnitte, gemessen). Scrollen spult, drei Schritte unten leuchten mit. Farbe-Chips weggelassen (Barber).",
+  "Film-Ende: fertiger Fade frontal, Kunde lächelt. Abweichung: Clipper-Nahaufnahme von hinten gibt es nicht als eigenes Bild, Clipper ist im Film zu sehen.",
+  "Bart statt Haarfarbe (Männer): Vorher/Nachher-Wisch am Bart, gleicher Spiegel-Look wie oben.",
+  "Lücke frei: als echte Karte in der Buchung (Beispiel, markiert) statt Handyfoto auf dem Tresen (keine Fake-Bildschirme). Dazu „Wie immer?“, Barber, Tag, Zeit.",
+  "Karriere: Ausbildung / Feste Kundschaft / Weiterbildung als große Mint-Typo, Bewerben in 60 s, echte Branchenzahlen (ZV, BIBB). Abweichung: Bild zeigt den freien Platz am Spiegel statt Gruppenfoto.",
+  "Handy: echte Seite auf 390 px statt Handy-in-der-Hand-Foto, Wisch funktioniert mit dem Finger."
  ]
 }
