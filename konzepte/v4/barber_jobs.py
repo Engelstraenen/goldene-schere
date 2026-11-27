@@ -1,0 +1,24 @@
+# Barber-Seite neu (27.11.2026, ohne Reel): Leitidee „Wisch drüber“ (Storyboard 1) für Männer. Aubergine #24121f + Mint #9fe3c6.
+import json
+PH = ("Real photograph, full-frame camera, natural true skin texture and individual hair strands, subtle film grain, true-to-life colours, "
+      "editorial quality, NOT CGI, no plastic or waxy skin. No text, no letters, no logos, no watermark. ")
+NOC = "NO clichés: NO barber pole, NO handlebar moustache, NO vintage skull or straight-razor imagery, NO thumbs up. Every door has exactly ONE handle. "
+SHOP = ("a modern dark barbershop with deep aubergine-tinted walls (#24121f), black leather barber chairs, warm low light, "
+        "large backlit mirrors with softly rounded corners and a thin cool mint LED light edge (#9fe3c6), ")
+CL = ("a young man about 24 (olive skin, dark brown eyes, short stubble, black barber cape)")
+J = []
+def j(i, ar, res, p, ref=None): J.append({"id": i, "ar": ar, "res": res, "ref": ref, "p": i + ". " + p})
+j("HS5-K-BEFORE", "16:9", "4K", PH + "View straight into a large backlit barbershop mirror: the reflection shows " + CL + " sitting in the barber chair, facing the camera, head and shoulders centred, with LONG, MESSY, GROWN-OUT dark curly hair covering his ears and forehead, slightly bored expression. " + SHOP + "the mirror frame and its mint light edge visible around the reflection, behind him in the reflection the dim shop. " + NOC)
+j("HS5-K-AFTER", "16:9", "4K", PH + "Edit the reference photo. Keep EVERYTHING exactly the same: same man, same face, same pose, same cape, same mirror, same light, same framing and background. Change ONLY his hair: a fresh mid skin fade on the sides, short textured curly top, sharp clean line-up at the forehead and temples, freshly cut, he now has a slight confident smile. " + NOC, ref="HS5-K-BEFORE")
+j("HS5-K-LOW", "16:9", "2K", PH + "Edit the reference photo. Keep everything exactly the same. Change ONLY the fade: a LOW skin fade that starts just above the ears, more hair left on the sides. " + NOC, ref="HS5-K-AFTER")
+j("HS5-K-HIGH", "16:9", "2K", PH + "Edit the reference photo. Keep everything exactly the same. Change ONLY the fade: a HIGH skin fade up to the crown, very short sides, the curly top unchanged. " + NOC, ref="HS5-K-AFTER")
+j("HS5-K-BUZZ", "16:9", "2K", PH + "Edit the reference photo. Keep everything exactly the same. Change ONLY the hair: an even short buzz cut all over with a crisp line-up, and a short neatly shaped full beard. " + NOC, ref="HS5-K-AFTER")
+j("HS5-K-BART0", "16:9", "2K", PH + "View straight into a backlit barbershop mirror: the reflection shows a man about 32 with short dark hair and an UNTIDY, overgrown, uneven full beard with scraggly cheek line and neck hair, black cape, front view centred. " + SHOP + NOC)
+j("HS5-K-BART1", "16:9", "2K", PH + "Edit the reference photo. Keep EVERYTHING exactly the same. Change ONLY the beard: freshly shaped full beard, even length, crisp cheek line, clean neckline, sharp contour. " + NOC, ref="HS5-K-BART0")
+j("HS5-K-WALL", "16:9", "2K", PH + "Front view of a wall of four tall backlit barbershop mirrors in a row, each with softly rounded corners and a thin mint LED edge; in each mirror the reflection of a different young male barber (about 24, 28, 31, 36; one with a full beard, one with a skin fade and thin chain, one with curly hair, one with a shaved head and glasses), each standing relaxed behind an empty black barber chair, black t-shirts. " + SHOP + NOC)
+j("HS5-K-BERATUNG", "16:9", "2K", PH + "In the backlit mirror: a young male barber in a black t-shirt stands behind a seated client (" + CL + " with long grown-out curly hair), both look into the mirror, the barber's flat hand rests on the side of the client's head showing where the fade will start, consultation before the cut. " + SHOP + NOC)
+j("HS5-K-CLIP", "16:9", "2K", PH + "Close over-the-shoulder macro reflected in the mirror: a barber's tattooed hand blends a skin fade on the side of a client's head with a cordless clipper and guard, fine dark hair clippings falling onto the black cape, the thin mint light edge of the mirror in frame. " + SHOP + NOC)
+j("HS5-K-CLOSE", "16:9", "2K", PH + "Closing time in the barbershop: one empty black barber chair in front of a lit backlit mirror with mint edge, in the reflection in the background the team of four young male barbers laughing together, relaxed end of day. " + SHOP + NOC)
+j("HS5-K-AKADEMIE", "16:9", "2K", PH + "Evening class in the same dark aubergine barbershop: two young apprentices (one woman, one man, about 19) practise fades with cordless clippers on mannequin training heads at the mirror counter, a master barber with a shaved head and glasses watches and points, warm light, mint mirror edges. " + NOC)
+json.dump(J, open(__file__.replace('barber_jobs.py', 'barber-jobs.json'), 'w'), ensure_ascii=False, indent=1)
+print(len(J))

@@ -11,9 +11,9 @@ MAP = {
  'HS4-F-SALON': ('haarscharf', 'salon', .5), 'HS4-F-COLOR': ('haarscharf', 'color-kupfer', None),
  **{f'HS4-F-L{i}': ('haarscharf', f'look{i}', None) for i in range(1, 7)},
  **{f'HS4-F-C{i}': ('haarscharf', k, None) for i, k in enumerate(['color-asch', 'color-honig', 'color-espresso', 'color-rose'], 1)},
- 'HS4-B-STREET2': ('barber', 'street', .5), 'HS4-B-INSIDE': ('barber', 'inside', .5), 'HS4-B-HALL': ('barber', 'hall', .5), 'HS4-B-CHAIR': ('barber', 'chair', .64), 'HS4-B-TEAM': ('barber', 'team', .5),
- 'HS4-B-BART': ('barber', 'bart', .5), 'HS4-B-RASUR': ('barber', 'rasur', .5), 'HS4-B-AKADEMIE': ('barber', 'akademie', .5), 'HS4-B-CLIPPER': ('barber', 'clipper', None),
- **{f'HS4-B-L{i}': ('barber', f'look{i}', None) for i in range(1, 5)},
+ 'HS5-K-BEFORE': ('barber', 'vorher', .5), 'HS5-K-AFTER': ('barber', 'nachher', .5), 'HS5-K-LOW': ('barber', 'fade-low', .5), 'HS5-K-HIGH': ('barber', 'fade-high', .5),
+ 'HS5-K-BUZZ': ('barber', 'buzz-bart', .5), 'HS5-K-BART0': ('barber', 'bart-vorher', .5), 'HS5-K-BART1': ('barber', 'bart-nachher', .5), 'HS5-K-WALL': ('barber', 'spiegelwand', None),
+ 'HS5-K-BERATUNG': ('barber', 'beratung', .5), 'HS5-K-CLIP': ('barber', 'clipper', .55), 'HS5-K-CLOSE': ('barber', 'feierabend', .5), 'HS5-K-AKADEMIE': ('barber', 'akademie', .5),
 }
 CACHE = os.path.join(RAW, '.cache.json'); cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
 for jid, (site, key, foc) in MAP.items():
