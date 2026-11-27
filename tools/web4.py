@@ -9,7 +9,7 @@ MAP = {
  'HS4-F-HERO': ('haarscharf', 'hero', None), 'HS4-F-TEAM': ('haarscharf', 'team', None), 'HS4-F-CHAIR': ('haarscharf', 'chair', .3),
  'HS4-F-BERATUNG': ('haarscharf', 'beratung', .5), 'HS4-F-FARBE': ('haarscharf', 'farbe-prozess', .5), 'HS4-F-AUSBILDUNG': ('haarscharf', 'ausbildung', .5),
  'HS4-F-SALON': ('haarscharf', 'salon', .5), 'HS4-F-COLOR': ('haarscharf', 'color-kupfer', None),
- **{f'HS4-F-L{i}': ('haarscharf', f'look{i}', None) for i in range(1, 7)},
+ **{f'HS4-F-L{i}': ('haarscharf', f'look{i}', None) for i in range(1, 13)},
  **{f'HS4-F-C{i}': ('haarscharf', k, None) for i, k in enumerate(['color-asch', 'color-honig', 'color-espresso', 'color-rose'], 1)},
  'HS5-K-BEFORE': ('barber', 'vorher', .5), 'HS5-K-AFTER': ('barber', 'nachher', .5), 'HS5-K-LOW': ('barber', 'fade-low', .5), 'HS5-K-HIGH': ('barber', 'fade-high', .5),
  'HS5-K-BUZZ': ('barber', 'buzz-bart', .5), 'HS5-K-BART0': ('barber', 'bart-vorher', .5), 'HS5-K-BART1': ('barber', 'bart-nachher', .5), 'HS5-K-WALL': ('barber', 'spiegelwand', None),
