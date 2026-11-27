@@ -6,7 +6,7 @@ NOTES = json.load(open('abnahme/notes.json'))
 SITES = [('haarscharf', 'HAARSCHARF · Friseur', 'Storyboard 2 „Eine Umdrehung“', 'https://engelstraenen.github.io/haarscharf-site/', 'https://github.com/Engelstraenen/haarscharf-site'),
          ('barber', 'KANTE · Barbershop', 'Storyboard 4 „Reinlaufen“ (nach Reel)', 'https://engelstraenen.github.io/barbershop-site/', 'https://github.com/Engelstraenen/barbershop-site')]
 STATUS = json.load(open('abnahme/status.json'))
-h = ['''<title>Haarscharf &amp; Kante Abnahme</title>
+h = ['''<title>Haarscharf Abnahme</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,800&family=Inter:wght@400;600&display=swap">
 <style>
@@ -39,9 +39,9 @@ textarea { width: 100%; min-height: 96px; font: 13px/1.4 ui-monospace, monospace
 .lb { position: fixed; inset: 0; background: rgba(0, 0, 0, .9); display: grid; place-items: center; z-index: 20; padding: 16px } .lb img { max-width: 100%; max-height: 100%; }
 button.x { position: fixed; top: max(12px, env(safe-area-inset-top, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); min-height: 44px; padding: 0 16px; border-radius: 999px; border: 0; background: #fff; color: #000; font-weight: 600 }
 </style>
-<div class="wrap"><header class="top"><h1>Abnahme: zwei neue Demo-Seiten</h1>
+<div class="wrap"><header class="top"><h1>Abnahme: HAARSCHARF</h1>
 <p>Je Storyboard-Panel: links das bestätigte Storyboard, daneben die gebaute Seite auf dem Laptop (1600×900) und dem Handy (390×844). Bild antippen = Vollbild. Darunter je Panel eine Zeile, was abweicht.</p></header>''']
-for key, name, sb, live, repo in SITES:
+for key, name, sb, live, repo in [x for x in SITES if x[0] in STATUS]:
     st = STATUS[key]
     h.append(f'<section class="site"><h2>{name}</h2><p style="margin:0;color:var(--mut)">{sb}</p><div class="links"><a class="btn" href="{live}">Live-Seite öffnen</a><a class="btn ghost" href="{repo}">GitHub-Repo</a></div>')
     h.append('<div class="pills">' + ''.join(f'<span class="pill">{k}: <b>{v}</b></span>' for k, v in st.items()) + '</div>')

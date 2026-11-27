@@ -36,6 +36,8 @@ Gratis zuerst (sjinn Unlimited). Bezahlte Endrender nur nach OK. Demo → GitHub
 - 27.11.2026: NEUBAU V4 (Banger-Seiten, Ablauf V2.71). 4 Storyboards (konzepte/v4, vorschau/v4). Eugen wählt ZWEI Seiten: Storyboard 2 „Eine Umdrehung“ = Friseur für alle Frisuren (HAARSCHARF, Studio-Grau #d8d5ce + Lackrot #c8102e, Archivo + Inter) und Storyboard 4 „Reinlaufen“ (nach seinem Reel KONKRETE) = Barbershop, Männer schneiden Männer (Arbeitsname KANTE, Beton #cbc7c0 + Schwarz + Acid-Lime #d4ff3a, Anton + Space Grotesk). Goldene Schere (Repo goldene-schere) bleibt unverändert.
 - 27.11.2026: Code je Seite in sites/haarscharf und sites/barber (eigene Git-Repos, im Haupt-Repo ignoriert). Bilder: konzepte/v4/bild_jobs.py → sjinn GPT Image 2 (Skript tools/sjinn_v4.js + sjinn_set.js, Format/Auflösung je Auftrag), holen tools/hol.py, Web-Fassung + Nachschärfen tools/web4.py, Personen-Masken (Riesenschrift hinter dem Kopf) tools/masken.py (rembg, ~/.venvs/rembg). Filme: konzepte/v4/film-prompts.md (Dreamina, Platz über Koordination).
 
+- 27.11.2026: Eugen lehnt Barbershop-Film ab (zwei Clips sichtbar, Halle wie 100 m). Neu: EIN Clip 15 s, nur Startbild (kompakter Laden), Tempo wie Reel KONKRETE (Tür 1 s, drin 1,5 s, Stuhl 3 s), Rest Handlung am Stuhl. Barber-Seite enger an die Reel-Vorlage (inkl. Preisliste). Zwei Repos: haarscharf-site (Friseur), barbershop-site (Barbershop).
+
 ## 12. Filiale Lintorf – Fakten (Stand 24.11.2026, Google Maps)
 - Goldene Schere Ratingen-Lintorf, Lintorfer Markt 4, 40885 Ratingen, Tel. 01575 9455704, keine eigene Website.
 - Mo–Fr 9–18, Sa 9–15, So zu. Google 4,7 (301), Themen: Termin, Bart, Jungs, Team. Link maps.google.com/?cid=263689196648639723.
