@@ -15,13 +15,14 @@ subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', vid, '-vf', f'fps={n
 fs = sorted(glob.glob(os.path.join(tmp, 'f_*.png')))
 for i, f in enumerate(fs):
     im = Image.open(f).convert('RGB'); w, h = im.size
+    if '--pre' in sys.argv: im = im.filter(ImageFilter.UnsharpMask(3, 110, 2))  # erst in Quellgröße schärfen (HAARSCHARF 27.11.: Laplace 53 -> 127)
     d = im.resize((DW, round(h * DW / w)), Image.LANCZOS) if w != DW else im
-    d.filter(ImageFilter.UnsharpMask(1.4, 60, 2)).save(os.path.join(out, 'd', f'f_{i:03d}.webp'), quality=72, method=4)
+    d.filter(ImageFilter.UnsharpMask(1, 50, 2) if '--pre' in sys.argv else ImageFilter.UnsharpMask(1.4, 60, 2)).save(os.path.join(out, 'd', f'f_{i:03d}.webp'), quality=82 if '--pre' in sys.argv else 72, method=4)
     if cm is None: m = im.resize((1600 if DW > 1920 else 1280, round(h * (1600 if DW > 1920 else 1280) / w)), Image.LANCZOS)
     else:
         cw = round(h * .62); x = int(min(max(cm * w - cw / 2, 0), w - cw)); m = im.crop((x, 0, x + cw, h))
         m = m.resize((round(m.width * MH / m.height), MH), Image.LANCZOS)
-    m.filter(ImageFilter.UnsharpMask(1.2, 55, 2)).save(os.path.join(out, 'm', f'f_{i:03d}.webp'), quality=70, method=4)
+    m.filter(ImageFilter.UnsharpMask(1, 45, 2) if '--pre' in sys.argv else ImageFilter.UnsharpMask(1.2, 55, 2)).save(os.path.join(out, 'm', f'f_{i:03d}.webp'), quality=80 if '--pre' in sys.argv else 70, method=4)
 json.dump({'n': len(fs), 'src': os.path.basename(vid)}, open(os.path.join(out, 'seq.json'), 'w'))
 print(len(fs), 'Bilder')
 if mask:
